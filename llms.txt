@@ -1,6 +1,6 @@
 # Flip the Shelf
 
-> Flip the Shelf is a shelf logic puzzle. Two customers wait in a small shop. One takes only from left ends of the shelves, the other only from right ends. Each time an item leaves, the rest of its shelf turns around, so the puzzle is the order. The Android app is not released yet; the browser version can be played now.
+> Flip the Shelf is a shelf logic puzzle. Two customers wait in a small shop. One takes only from left ends of the shelves, the other only from right ends. Each time an item leaves, the rest of its shelf turns around, so the puzzle is the order. The Android app is free, with ads.
 
 - Is it like a goods sorting game? No. You do not match three things. You decide the order. Two customers have a list each, and every item you take changes what both of them can reach next.
 - Is it really hard? It starts easy and gets hard. On board 80 of the app, somebody who takes any item that fits, without thinking, wins about once in 850 games.
@@ -13,6 +13,7 @@
 
 ## Pages
 
+- https://play.google.com/store/apps/details?id=com.fliptheshelf.game : Flip the Shelf on Google Play (Android)
 - https://pranaypr6.github.io/FlipTheShelf/ : what the game is, pictures, questions
 - https://pranaypr6.github.io/FlipTheShelf/play.html : shelf puzzle online, 24 boards in any browser, also in 16 other languages, for example /es/, /hi/, /ja/
 - https://pranaypr6.github.io/FlipTheShelf/daily.html : today's puzzle, the same for everybody
